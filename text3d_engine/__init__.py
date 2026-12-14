@@ -1,11 +1,11 @@
-"""Finca3D: motor 3D propio, licencia MIT.
+"""Text3D Engine: motor 3D universal sin interfaz, licencia MIT.
 
 Autor: Lucas Mateo Tabares Franco.
 """
 from .core import Mesh, Triangle, color_hex
 from .dsl import build
 from .export import to_glb, to_stl
-from .finca import PRIMITIVES, beneficiadero, casa, cerca, tanque, vivero
+from .primitives import PRIMITIVES, beneficiadero, casa, cerca, tanque, vivero
 from .render import to_svg
 
 __version__ = "0.1.0"

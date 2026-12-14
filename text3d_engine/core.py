@@ -1,4 +1,4 @@
-"""Núcleo geométrico de Finca3D.
+"""Núcleo geométrico de Text3D Engine.
 
 Código propio, licencia MIT. Solo biblioteca estándar de Python.
 

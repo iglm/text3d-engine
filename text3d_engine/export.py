@@ -19,7 +19,7 @@ def _check(mesh: Mesh) -> None:
 def to_stl(mesh: Mesh) -> bytes:
     """STL binario, unidades en metros."""
     _check(mesh)
-    out = [b"Finca3D - motor 3D propio, licencia MIT".ljust(80, b"\0"),
+    out = [b"Text3D Engine - motor 3D propio, licencia MIT".ljust(80, b"\0"),
            struct.pack("<I", len(mesh))]
     for t in mesh.triangles:
         n = t.normal()
@@ -98,11 +98,11 @@ def to_glb(mesh: Mesh) -> bytes:
         })
 
     gltf = {
-        "asset": {"version": "2.0", "generator": "Finca3D (MIT)"},
+        "asset": {"version": "2.0", "generator": "Text3D Engine (MIT)"},
         "scene": 0,
         "scenes": [{"nodes": [0]}],
-        "nodes": [{"mesh": 0, "name": "finca3d"}],
-        "meshes": [{"name": "finca3d", "primitives": primitives}],
+        "nodes": [{"mesh": 0, "name": "text3d-engine"}],
+        "meshes": [{"name": "text3d-engine", "primitives": primitives}],
         "materials": materials,
         "accessors": accessors,
         "bufferViews": buffer_views,

@@ -3,9 +3,9 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "finca3d"
+name = "text3d-engine"
 version = "0.1.0"
-description = "Motor 3D propio (MIT): piezas de finca por texto, STL/GLB y render SVG sin GPU"
+description = "Text3D Engine (MIT): motor 3D universal sin interfaz, modelos paramétricos por texto, STL/GLB y render SVG sin GPU"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Lucas Mateo Tabares Franco" }]
@@ -13,7 +13,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
-finca3d = "finca3d.cli:main"
+text3d-engine = "text3d_engine.cli:main"
 
 [tool.setuptools]
-packages = ["finca3d"]
+packages = ["text3d_engine"]

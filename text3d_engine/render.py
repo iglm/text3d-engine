@@ -42,7 +42,7 @@ def _light(triangle: Triangle) -> float:
 
 
 def to_svg(mesh: Mesh, view: str = "iso", width: int = 900,
-           title: str = "Finca3D") -> str:
+           title: str = "Text3D Engine") -> str:
     if view not in VIEWS:
         raise ValueError(f"vista desconocida: {view!r} ({', '.join(VIEWS)})")
     problems = mesh.validate()

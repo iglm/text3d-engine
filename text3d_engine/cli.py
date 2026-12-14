@@ -1,8 +1,8 @@
-"""CLI de Finca3D.
+"""CLI de Text3D Engine.
 
-    python3 -m finca3d "casa() + tanque() | mover(x=8)" -o finca.glb
-    python3 -m finca3d --archivo examples/finca-completa.finca \
-        -o finca.stl --render finca.svg --inspect
+    python3 -m text3d_engine "casa() + tanque() | mover(x=8)" -o escena.glb
+    python3 -m text3d_engine --archivo examples/escena-ejemplo.text3d \
+        -o escena.stl --render escena.svg --inspect
 
 Estricto por defecto: si el DSL o la malla no son válidos, no se
 escribe ni se toca ningún archivo de salida.
@@ -23,7 +23,7 @@ from .render import VIEWS, to_svg
 
 def _write_atomic(path: Path, data: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=".finca3d-")
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=".text3d-engine-")
     try:
         with os.fdopen(fd, "wb") as handle:
             handle.write(data)
@@ -36,11 +36,11 @@ def _write_atomic(path: Path, data: bytes) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        prog="finca3d",
-        description="Motor 3D propio (MIT): DSL por tubería, primitivas "
-                    "de finca, exportación STL/GLB y render SVG sin GPU.")
+        prog="text3d-engine",
+        description="Text3D Engine (MIT): motor 3D universal sin interfaz, "
+                    "DSL por tubería, exportación STL/GLB y render SVG sin GPU.")
     parser.add_argument("dsl", nargs="?", help="texto DSL, ej. \"casa()\"")
-    parser.add_argument("--archivo", help="archivo .finca con el DSL")
+    parser.add_argument("--archivo", help="archivo .text3d con el DSL")
     parser.add_argument("-o", "--salida",
                         help="archivo .stl o .glb de salida")
     parser.add_argument("--render", help="archivo .svg de verificación")

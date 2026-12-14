@@ -1,4 +1,8 @@
-"""Primitivas paramétricas de finca cafetera.
+"""Primitivas paramétricas de ejemplo (una finca cafetera).
+
+El motor es universal; estas piezas son solo el primer dominio de
+ejemplo y muestran el patrón para agregar primitivas de cualquier
+tema.
 
 Medidas en metros, valores por defecto de referencia para prototipos
 y juegos; cada pieza declara partes semánticas seleccionables.

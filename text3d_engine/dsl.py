@@ -1,4 +1,4 @@
-"""DSL por tubería de Finca3D.
+"""DSL por tubería de Text3D Engine.
 
 Ejemplo::
 
@@ -20,7 +20,7 @@ import re
 from dataclasses import replace
 
 from .core import Mesh, color_hex
-from .finca import PRIMITIVES
+from .primitives import PRIMITIVES
 
 _CALL = re.compile(r"^([a-z_][a-z0-9_]*)\s*\((.*)\)$", re.DOTALL)
 _ARG = re.compile(r"^([a-z_][a-z0-9_]*)\s*=\s*(.+)$")

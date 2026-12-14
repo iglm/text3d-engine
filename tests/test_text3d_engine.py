@@ -2,9 +2,9 @@ import json
 import struct
 import unittest
 
-from finca3d import build, to_glb, to_stl, to_svg
-from finca3d.core import Mesh
-from finca3d.finca import beneficiadero, casa, cerca, tanque, vivero
+from text3d_engine import build, to_glb, to_stl, to_svg
+from text3d_engine.core import Mesh
+from text3d_engine.primitives import beneficiadero, casa, cerca, tanque, vivero
 
 
 class PrimitivasTest(unittest.TestCase):
