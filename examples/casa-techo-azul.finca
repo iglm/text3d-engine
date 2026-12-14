@@ -1,0 +1,1 @@
+casa(ancho=7, fondo=6, alto=3) | seleccionar(techo) | pintar(color=azul) | seleccionar(todos)

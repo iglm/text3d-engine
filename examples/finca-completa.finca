@@ -1,0 +1,1 @@
+casa(ancho=6, fondo=5) + beneficiadero(x=9) + tanque(x=-6, y=4) + vivero(y=8) + cerca(largo=16, postes=9, y=-5)
